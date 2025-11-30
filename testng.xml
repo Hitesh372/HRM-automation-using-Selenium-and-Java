@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd"><suite name="All Test Suite"><test verbose="2" preserve-order="true" name="C:/Users/hitesh/IdeaProjects/AutomtionOrangeHRM"><classes><class name="testcases.JobModuleTest"><methods><include name="testJobTitle"/></methods></class><class name="testcases.LeaveModuleTest"><methods><include name="testFullLeaveProcess"/></methods></class><class name="testcases.LoginTest"><methods><include name="testValidLogin"/></methods></class></classes></test></suite>
